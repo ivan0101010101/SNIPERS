@@ -1,0 +1,28 @@
+{
+  "name": "solana-sniper-bot",
+  "version": "1.0.0",
+  "description": "Solana sniper bot for PumpSwap AMM",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "solana",
+    "bot",
+    "sniper",
+    "pumpswap"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@metaplex-foundation/mpl-token-metadata": "^3.2.1",
+    "@pump-fun/pump-swap-sdk": "latest",
+    "@solana/spl-token": "^0.4.6",
+    "@solana/web3.js": "^1.91.7",
+    "bn.js": "^5.2.1",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "ora": "^5.4.1"
+  }
+}
